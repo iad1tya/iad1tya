@@ -1,8 +1,4 @@
 
-
-  <img src="https://iad1tya.cyou/assets/homepage.gif" alt="Homepage GIF" width="300" />
-
-  <h1>Hi 👋, I'm Aditya</h1>
   <h3>Software engineer building products people love</h3>
 
   <p>
