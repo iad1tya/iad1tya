@@ -23,7 +23,7 @@
     <img src="assets/Buymeacoffee.png" style="height: 35px; width: 35px;" alt="Buy Me a Coffee" />
   </a>
   <a href="https://support.iad1tya.cyou" style="text-decoration: none;">
-    <img src="assets/Crypto.png" style="height: 35px; width: 39px;" alt="Buy Me a Coffee" />
+    <img src="assets/Crypto.png" style="height: 35px; width: 43px;" alt="Buy Me a Coffee" />
   </a>
     <a href="https://support.iad1tya.cyou" style="text-decoration: none;">
     <img src="assets/UPI.png" style="height: 35px; width: 35px;" alt="Buy Me a Coffee" />
