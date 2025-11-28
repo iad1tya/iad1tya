@@ -20,7 +20,7 @@
 <h4 style="font-size: 1.7em;">Contribute towards my projects:</h4>
 <p>
   <a href="https://www.buymeacoffee.com/iad1tya" style="text-decoration: none;">
-    <img src="assets/Buymeacoffee.png" style="height: 35px; width: 35px;" alt="Buy Me a Coffee" />
+    <img src="assets/buymeacoffee.png" style="height: 35px; width: 35px;" alt="Buy Me a Coffee" />
   </a>
   <a href="https://support.iad1tya.cyou" style="text-decoration: none;">
     <img src="assets/Crypto.png" style="height: 35px; width: 43px;" alt="Crypto" />
