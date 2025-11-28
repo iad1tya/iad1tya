@@ -7,7 +7,7 @@
 <h4 style="font-size: 1.7em;">Follow me on:</h4>
 <p>
   <a href="https://twitter.com/xad1tya" target="_blank">
-    <img src="assets/X.png" alt="Twitter" style="height: 25px; width: 30px;" />
+    <img src="assets/Twitter.png" alt="Twitter" style="height: 25px; width: 30px;" />
   </a>
   <a href="https://linkedin.com/in/iad1tya" target="_blank">
     <img src="assets/Linkedin.png" alt="LinkedIn" style="height: 25px; width: 30px;" />
@@ -23,6 +23,6 @@
     <img src="assets/buymeacoffee.png" style="height: 35px; width: 140px;" alt="Buy Me a Coffee" />
   </a>
     <a href="https://support.iad1tya.cyou">
-    <img src="assets/Crypto-UPI.png" style="height: 35px; width: 140px;" alt="Buy Me a Coffee" />
+    <img src="assets/Crytpo-UPI.png" style="height: 35px; width: 140px;" alt="Buy Me a Coffee" />
   </a>
 </p>
